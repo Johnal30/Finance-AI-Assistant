@@ -1,0 +1,8 @@
+{
+    "sentiment_model": "LogisticRegression",
+    "vectorizer": "TF-IDF",
+    "summarization_model": "sshleifer/distilbart-cnn-6-6",
+    "question_answering_model": "deepset/minilm-uncased-squad2",
+    "keyword_extraction": "Frequency-based NLP",
+    "device": "CPU"
+}
