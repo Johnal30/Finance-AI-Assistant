@@ -1,0 +1,46 @@
+text,sentiment,category,cleaned_text
+The company reported record revenue and strong annual growth.,positive,Company Performance,the company reported record revenue and strong annual growth
+The technology company exceeded analyst earnings expectations.,positive,Earnings,the technology company exceeded analyst earnings expectations
+The company announced a major expansion into international markets.,positive,Business Growth,the company announced a major expansion into international markets
+Stock prices increased following the company's strong quarterly results.,positive,Stock Market,stock prices increased following the companys strong quarterly results
+The business reported higher profits compared to the previous year.,positive,Earnings,the business reported higher profits compared to the previous year
+Investors responded positively to the company's new product launch.,positive,Business Growth,investors responded positively to the companys new product launch
+The company successfully reduced operating costs and improved profitability.,positive,Company Performance,the company successfully reduced operating costs and improved profitability
+The retailer experienced significant growth in online sales.,positive,Business Growth,the retailer experienced significant growth in online sales
+Strong consumer demand contributed to higher quarterly revenue.,positive,Economy,strong consumer demand contributed to higher quarterly revenue
+The company increased its annual earnings forecast after strong results.,positive,Earnings,the company increased its annual earnings forecast after strong results
+The stock market rallied as investor confidence improved.,positive,Stock Market,the stock market rallied as investor confidence improved
+The company secured a major contract expected to increase future revenue.,positive,Business Growth,the company secured a major contract expected to increase future revenue
+The bank reported improved earnings and stronger financial performance.,positive,Earnings,the bank reported improved earnings and stronger financial performance
+Economic growth accelerated as business activity increased.,positive,Economy,economic growth accelerated as business activity increased
+The company announced a dividend increase following strong profits.,positive,Company Performance,the company announced a dividend increase following strong profits
+The company reported a significant decline in quarterly revenue.,negative,Company Performance,the company reported a significant decline in quarterly revenue
+The retailer missed earnings expectations and lowered its forecast.,negative,Earnings,the retailer missed earnings expectations and lowered its forecast
+Shares fell sharply following disappointing financial results.,negative,Stock Market,shares fell sharply following disappointing financial results
+The company announced major layoffs due to declining sales.,negative,Business Growth,the company announced major layoffs due to declining sales
+Rising operating costs reduced the company's overall profitability.,negative,Company Performance,rising operating costs reduced the companys overall profitability
+Investors expressed concern after the company reported growing losses.,negative,Earnings,investors expressed concern after the company reported growing losses
+The business experienced a significant drop in customer demand.,negative,Business Growth,the business experienced a significant drop in customer demand
+The stock market declined amid increasing economic uncertainty.,negative,Stock Market,the stock market declined amid increasing economic uncertainty
+The company reduced its annual earnings forecast.,negative,Earnings,the company reduced its annual earnings forecast
+"A major business project was delayed, increasing expected expenses.",negative,Business Growth,a major business project was delayed increasing expected expenses
+The bank reported higher loan defaults and lower profits.,negative,Earnings,the bank reported higher loan defaults and lower profits
+Inflation increased and placed additional pressure on consumers.,negative,Economy,inflation increased and placed additional pressure on consumers
+"The company lost a major customer contract, affecting future revenue.",negative,Company Performance,the company lost a major customer contract affecting future revenue
+Weak economic activity contributed to declining business investment.,negative,Economy,weak economic activity contributed to declining business investment
+The company suspended its dividend after reporting financial losses.,negative,Company Performance,the company suspended its dividend after reporting financial losses
+The company scheduled its quarterly earnings announcement for next week.,neutral,Earnings,the company scheduled its quarterly earnings announcement for next week
+The Federal Reserve released its latest economic policy statement.,neutral,Economy,the federal reserve released its latest economic policy statement
+The company appointed a new member to its board of directors.,neutral,Company Performance,the company appointed a new member to its board of directors
+Shares traded with little change during the afternoon session.,neutral,Stock Market,shares traded with little change during the afternoon session
+The retailer plans to open three additional stores next year.,neutral,Business Growth,the retailer plans to open three additional stores next year
+The company published its annual financial report.,neutral,Company Performance,the company published its annual financial report
+The central bank announced the date of its next policy meeting.,neutral,Economy,the central bank announced the date of its next policy meeting
+The technology company introduced its updated corporate strategy.,neutral,Business Growth,the technology company introduced its updated corporate strategy
+The stock exchange released its monthly trading report.,neutral,Stock Market,the stock exchange released its monthly trading report
+The company will hold its annual shareholder meeting in June.,neutral,Company Performance,the company will hold its annual shareholder meeting in june
+The bank published its latest quarterly financial statement.,neutral,Earnings,the bank published its latest quarterly financial statement
+The government released updated employment statistics.,neutral,Economy,the government released updated employment statistics
+The company announced a change in its executive leadership team.,neutral,Company Performance,the company announced a change in its executive leadership team
+Trading activity remained relatively stable throughout the session.,neutral,Stock Market,trading activity remained relatively stable throughout the session
+The retailer released its upcoming seasonal product schedule.,neutral,Business Growth,the retailer released its upcoming seasonal product schedule

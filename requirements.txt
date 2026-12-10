@@ -1,0 +1,11 @@
+
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+gradio
+torch
+transformers==4.44.2
+sentencepiece
