@@ -1,0 +1,9 @@
+Test,Expected Result,Actual Result,Status
+Positive Sentiment,Positive sentiment predicted,positive,Pass
+Negative Sentiment,Negative sentiment predicted,negative,Pass
+Neutral Sentiment,Neutral sentiment predicted,neutral,Pass
+Article Summarization,Summary successfully generated,Summary generated,Pass
+Keyword Extraction,Important keywords extracted,"company, major, technology, reported, strong, financial, results, latest",Pass
+Question Answering,Relevant answer returned,No answer generated,Review
+Empty Input,Validation message displayed,Validation message displayed,Pass
+Short Input,Validation message displayed,Validation message displayed,Pass
